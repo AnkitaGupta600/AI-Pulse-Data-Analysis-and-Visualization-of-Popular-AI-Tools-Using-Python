@@ -1,0 +1,481 @@
+Date,Tool_Name,Category,Users,Rating
+2024-01-01,ChatGPT,Chatbot,181645472,9.6
+2024-02-01,ChatGPT,Chatbot,177871767,9.6
+2024-03-01,ChatGPT,Chatbot,191488154,9.6
+2024-04-01,ChatGPT,Chatbot,196407367,9.6
+2024-05-01,ChatGPT,Chatbot,183433727,9.6
+2024-06-01,ChatGPT,Chatbot,190970903,9.6
+2024-07-01,ChatGPT,Chatbot,203486668,9.6
+2024-08-01,ChatGPT,Chatbot,204801798,9.6
+2024-09-01,ChatGPT,Chatbot,210792388,9.6
+2024-10-01,ChatGPT,Chatbot,209611543,9.6
+2024-11-01,ChatGPT,Chatbot,225207694,9.6
+2024-12-01,ChatGPT,Chatbot,229029642,9.6
+2025-01-01,ChatGPT,Chatbot,228735734,9.6
+2025-02-01,ChatGPT,Chatbot,240723509,9.6
+2025-03-01,ChatGPT,Chatbot,240837268,9.6
+2025-04-01,ChatGPT,Chatbot,236011230,9.6
+2025-05-01,ChatGPT,Chatbot,249834992,9.6
+2025-06-01,ChatGPT,Chatbot,244793052,9.6
+2025-07-01,ChatGPT,Chatbot,263859398,9.6
+2025-08-01,ChatGPT,Chatbot,261833254,9.6
+2025-09-01,ChatGPT,Chatbot,265987174,9.6
+2025-10-01,ChatGPT,Chatbot,267246807,9.6
+2025-11-01,ChatGPT,Chatbot,288482470,9.6
+2025-12-01,ChatGPT,Chatbot,282526009,9.6
+2024-01-01,Google Gemini,Chatbot,88843514,9.0
+2024-02-01,Google Gemini,Chatbot,92165962,9.0
+2024-03-01,Google Gemini,Chatbot,97949851,9.0
+2024-04-01,Google Gemini,Chatbot,100878579,9.0
+2024-05-01,Google Gemini,Chatbot,104555844,9.0
+2024-06-01,Google Gemini,Chatbot,108273304,9.0
+2024-07-01,Google Gemini,Chatbot,117741085,9.0
+2024-08-01,Google Gemini,Chatbot,113109035,9.0
+2024-09-01,Google Gemini,Chatbot,116691593,9.0
+2024-10-01,Google Gemini,Chatbot,119666222,9.0
+2024-11-01,Google Gemini,Chatbot,129299917,9.0
+2024-12-01,Google Gemini,Chatbot,135847591,9.0
+2025-01-01,Google Gemini,Chatbot,135531286,9.0
+2025-02-01,Google Gemini,Chatbot,137208332,9.0
+2025-03-01,Google Gemini,Chatbot,142079132,9.0
+2025-04-01,Google Gemini,Chatbot,153724313,9.0
+2025-05-01,Google Gemini,Chatbot,159538482,9.0
+2025-06-01,Google Gemini,Chatbot,164152720,9.0
+2025-07-01,Google Gemini,Chatbot,163836349,9.0
+2025-08-01,Google Gemini,Chatbot,174230210,9.0
+2025-09-01,Google Gemini,Chatbot,179707884,9.0
+2025-10-01,Google Gemini,Chatbot,186564842,9.0
+2025-11-01,Google Gemini,Chatbot,196851185,9.0
+2025-12-01,Google Gemini,Chatbot,199882152,9.0
+2024-01-01,Claude,Chatbot,40814696,9.3
+2024-02-01,Claude,Chatbot,41684338,9.3
+2024-03-01,Claude,Chatbot,43639253,9.3
+2024-04-01,Claude,Chatbot,45846696,9.3
+2024-05-01,Claude,Chatbot,44748742,9.3
+2024-06-01,Claude,Chatbot,48199401,9.3
+2024-07-01,Claude,Chatbot,49898554,9.3
+2024-08-01,Claude,Chatbot,51628407,9.3
+2024-09-01,Claude,Chatbot,54290900,9.3
+2024-10-01,Claude,Chatbot,59485793,9.3
+2024-11-01,Claude,Chatbot,57671801,9.3
+2024-12-01,Claude,Chatbot,63366906,9.3
+2025-01-01,Claude,Chatbot,60808094,9.3
+2025-02-01,Claude,Chatbot,65933810,9.3
+2025-03-01,Claude,Chatbot,69605260,9.3
+2025-04-01,Claude,Chatbot,73304644,9.3
+2025-05-01,Claude,Chatbot,76517786,9.3
+2025-06-01,Claude,Chatbot,79770453,9.3
+2025-07-01,Claude,Chatbot,80184917,9.3
+2025-08-01,Claude,Chatbot,83105040,9.3
+2025-09-01,Claude,Chatbot,89900842,9.3
+2025-10-01,Claude,Chatbot,90627596,9.3
+2025-11-01,Claude,Chatbot,91168824,9.3
+2025-12-01,Claude,Chatbot,95236744,9.3
+2024-01-01,Microsoft Copilot,Productivity,68069150,8.6
+2024-02-01,Microsoft Copilot,Productivity,72820138,8.6
+2024-03-01,Microsoft Copilot,Productivity,73857985,8.6
+2024-04-01,Microsoft Copilot,Productivity,76943855,8.6
+2024-05-01,Microsoft Copilot,Productivity,76276527,8.6
+2024-06-01,Microsoft Copilot,Productivity,79575258,8.6
+2024-07-01,Microsoft Copilot,Productivity,82702074,8.6
+2024-08-01,Microsoft Copilot,Productivity,82435799,8.6
+2024-09-01,Microsoft Copilot,Productivity,86456928,8.6
+2024-10-01,Microsoft Copilot,Productivity,85684432,8.6
+2024-11-01,Microsoft Copilot,Productivity,88629964,8.6
+2024-12-01,Microsoft Copilot,Productivity,90794232,8.6
+2025-01-01,Microsoft Copilot,Productivity,90764847,8.6
+2025-02-01,Microsoft Copilot,Productivity,97905496,8.6
+2025-03-01,Microsoft Copilot,Productivity,97515335,8.6
+2025-04-01,Microsoft Copilot,Productivity,101418871,8.6
+2025-05-01,Microsoft Copilot,Productivity,105414102,8.6
+2025-06-01,Microsoft Copilot,Productivity,107940123,8.6
+2025-07-01,Microsoft Copilot,Productivity,111355434,8.6
+2025-08-01,Microsoft Copilot,Productivity,111574880,8.6
+2025-09-01,Microsoft Copilot,Productivity,113246541,8.6
+2025-10-01,Microsoft Copilot,Productivity,117289553,8.6
+2025-11-01,Microsoft Copilot,Productivity,114409777,8.6
+2025-12-01,Microsoft Copilot,Productivity,118160208,8.6
+2024-01-01,Perplexity,Search,28809570,8.8
+2024-02-01,Perplexity,Search,30412089,8.8
+2024-03-01,Perplexity,Search,33153657,8.8
+2024-04-01,Perplexity,Search,33305011,8.8
+2024-05-01,Perplexity,Search,35369688,8.8
+2024-06-01,Perplexity,Search,38842625,8.8
+2024-07-01,Perplexity,Search,38650250,8.8
+2024-08-01,Perplexity,Search,41729146,8.8
+2024-09-01,Perplexity,Search,41468089,8.8
+2024-10-01,Perplexity,Search,44308084,8.8
+2024-11-01,Perplexity,Search,45261262,8.8
+2024-12-01,Perplexity,Search,48190410,8.8
+2025-01-01,Perplexity,Search,52158999,8.8
+2025-02-01,Perplexity,Search,50410847,8.8
+2025-03-01,Perplexity,Search,56282423,8.8
+2025-04-01,Perplexity,Search,58472550,8.8
+2025-05-01,Perplexity,Search,59589672,8.8
+2025-06-01,Perplexity,Search,60650845,8.8
+2025-07-01,Perplexity,Search,66397729,8.8
+2025-08-01,Perplexity,Search,68136013,8.8
+2025-09-01,Perplexity,Search,72856454,8.8
+2025-10-01,Perplexity,Search,75656800,8.8
+2025-11-01,Perplexity,Search,82806235,8.8
+2025-12-01,Perplexity,Search,81972118,8.8
+2024-01-01,Midjourney,Image Generation,19385901,9.1
+2024-02-01,Midjourney,Image Generation,20308641,9.1
+2024-03-01,Midjourney,Image Generation,20536651,9.1
+2024-04-01,Midjourney,Image Generation,21446243,9.1
+2024-05-01,Midjourney,Image Generation,21333492,9.1
+2024-06-01,Midjourney,Image Generation,21245246,9.1
+2024-07-01,Midjourney,Image Generation,22162398,9.1
+2024-08-01,Midjourney,Image Generation,20677998,9.1
+2024-09-01,Midjourney,Image Generation,21241478,9.1
+2024-10-01,Midjourney,Image Generation,21265675,9.1
+2024-11-01,Midjourney,Image Generation,21834086,9.1
+2024-12-01,Midjourney,Image Generation,21391811,9.1
+2025-01-01,Midjourney,Image Generation,22965922,9.1
+2025-02-01,Midjourney,Image Generation,22610119,9.1
+2025-03-01,Midjourney,Image Generation,21975091,9.1
+2025-04-01,Midjourney,Image Generation,22511945,9.1
+2025-05-01,Midjourney,Image Generation,23672144,9.1
+2025-06-01,Midjourney,Image Generation,24281646,9.1
+2025-07-01,Midjourney,Image Generation,25355980,9.1
+2025-08-01,Midjourney,Image Generation,26274337,9.1
+2025-09-01,Midjourney,Image Generation,24707195,9.1
+2025-10-01,Midjourney,Image Generation,23916139,9.1
+2025-11-01,Midjourney,Image Generation,23302042,9.1
+2025-12-01,Midjourney,Image Generation,25345194,9.1
+2024-01-01,DALL-E,Image Generation,24390294,8.5
+2024-02-01,DALL-E,Image Generation,24885989,8.5
+2024-03-01,DALL-E,Image Generation,24935152,8.5
+2024-04-01,DALL-E,Image Generation,25496665,8.5
+2024-05-01,DALL-E,Image Generation,26635028,8.5
+2024-06-01,DALL-E,Image Generation,26138702,8.5
+2024-07-01,DALL-E,Image Generation,26099455,8.5
+2024-08-01,DALL-E,Image Generation,25612755,8.5
+2024-09-01,DALL-E,Image Generation,25306839,8.5
+2024-10-01,DALL-E,Image Generation,26466840,8.5
+2024-11-01,DALL-E,Image Generation,27029875,8.5
+2024-12-01,DALL-E,Image Generation,28737558,8.5
+2025-01-01,DALL-E,Image Generation,27615976,8.5
+2025-02-01,DALL-E,Image Generation,28546032,8.5
+2025-03-01,DALL-E,Image Generation,27531698,8.5
+2025-04-01,DALL-E,Image Generation,27172429,8.5
+2025-05-01,DALL-E,Image Generation,27577097,8.5
+2025-06-01,DALL-E,Image Generation,28003731,8.5
+2025-07-01,DALL-E,Image Generation,30698111,8.5
+2025-08-01,DALL-E,Image Generation,28369674,8.5
+2025-09-01,DALL-E,Image Generation,30056613,8.5
+2025-10-01,DALL-E,Image Generation,28753109,8.5
+2025-11-01,DALL-E,Image Generation,30622632,8.5
+2025-12-01,DALL-E,Image Generation,30375187,8.5
+2024-01-01,Stable Diffusion,Image Generation,14929512,8.2
+2024-02-01,Stable Diffusion,Image Generation,15071546,8.2
+2024-03-01,Stable Diffusion,Image Generation,14882339,8.2
+2024-04-01,Stable Diffusion,Image Generation,15475990,8.2
+2024-05-01,Stable Diffusion,Image Generation,15153552,8.2
+2024-06-01,Stable Diffusion,Image Generation,14887164,8.2
+2024-07-01,Stable Diffusion,Image Generation,14952077,8.2
+2024-08-01,Stable Diffusion,Image Generation,15722439,8.2
+2024-09-01,Stable Diffusion,Image Generation,16480727,8.2
+2024-10-01,Stable Diffusion,Image Generation,15905693,8.2
+2024-11-01,Stable Diffusion,Image Generation,15868014,8.2
+2024-12-01,Stable Diffusion,Image Generation,16157611,8.2
+2025-01-01,Stable Diffusion,Image Generation,16747802,8.2
+2025-02-01,Stable Diffusion,Image Generation,16319766,8.2
+2025-03-01,Stable Diffusion,Image Generation,16109268,8.2
+2025-04-01,Stable Diffusion,Image Generation,16952767,8.2
+2025-05-01,Stable Diffusion,Image Generation,16718970,8.2
+2025-06-01,Stable Diffusion,Image Generation,17370758,8.2
+2025-07-01,Stable Diffusion,Image Generation,16797154,8.2
+2025-08-01,Stable Diffusion,Image Generation,16188219,8.2
+2025-09-01,Stable Diffusion,Image Generation,16212470,8.2
+2025-10-01,Stable Diffusion,Image Generation,17850188,8.2
+2025-11-01,Stable Diffusion,Image Generation,17994626,8.2
+2025-12-01,Stable Diffusion,Image Generation,17119834,8.2
+2024-01-01,GitHub Copilot,Coding,24712609,9.0
+2024-02-01,GitHub Copilot,Coding,26748485,9.0
+2024-03-01,GitHub Copilot,Coding,25393307,9.0
+2024-04-01,GitHub Copilot,Coding,26199623,9.0
+2024-05-01,GitHub Copilot,Coding,28127906,9.0
+2024-06-01,GitHub Copilot,Coding,27950360,9.0
+2024-07-01,GitHub Copilot,Coding,28987880,9.0
+2024-08-01,GitHub Copilot,Coding,29571432,9.0
+2024-09-01,GitHub Copilot,Coding,30768548,9.0
+2024-10-01,GitHub Copilot,Coding,32539888,9.0
+2024-11-01,GitHub Copilot,Coding,32089080,9.0
+2024-12-01,GitHub Copilot,Coding,33435844,9.0
+2025-01-01,GitHub Copilot,Coding,31554280,9.0
+2025-02-01,GitHub Copilot,Coding,34412406,9.0
+2025-03-01,GitHub Copilot,Coding,34430748,9.0
+2025-04-01,GitHub Copilot,Coding,34883550,9.0
+2025-05-01,GitHub Copilot,Coding,36134923,9.0
+2025-06-01,GitHub Copilot,Coding,37659150,9.0
+2025-07-01,GitHub Copilot,Coding,40062839,9.0
+2025-08-01,GitHub Copilot,Coding,38375926,9.0
+2025-09-01,GitHub Copilot,Coding,41003055,9.0
+2025-10-01,GitHub Copilot,Coding,41379644,9.0
+2025-11-01,GitHub Copilot,Coding,42616200,9.0
+2025-12-01,GitHub Copilot,Coding,45442374,9.0
+2024-01-01,Cursor,Coding,8129147,9.2
+2024-02-01,Cursor,Coding,8820234,9.2
+2024-03-01,Cursor,Coding,8947135,9.2
+2024-04-01,Cursor,Coding,9329197,9.2
+2024-05-01,Cursor,Coding,10031987,9.2
+2024-06-01,Cursor,Coding,10783688,9.2
+2024-07-01,Cursor,Coding,11408266,9.2
+2024-08-01,Cursor,Coding,11637717,9.2
+2024-09-01,Cursor,Coding,12785399,9.2
+2024-10-01,Cursor,Coding,13608372,9.2
+2024-11-01,Cursor,Coding,15408800,9.2
+2024-12-01,Cursor,Coding,16041463,9.2
+2025-01-01,Cursor,Coding,15685517,9.2
+2025-02-01,Cursor,Coding,16916313,9.2
+2025-03-01,Cursor,Coding,17293143,9.2
+2025-04-01,Cursor,Coding,18832706,9.2
+2025-05-01,Cursor,Coding,20515232,9.2
+2025-06-01,Cursor,Coding,22321483,9.2
+2025-07-01,Cursor,Coding,22335260,9.2
+2025-08-01,Cursor,Coding,23729791,9.2
+2025-09-01,Cursor,Coding,24004288,9.2
+2025-10-01,Cursor,Coding,27063790,9.2
+2025-11-01,Cursor,Coding,27909471,9.2
+2025-12-01,Cursor,Coding,30072639,9.2
+2024-01-01,Canva AI,Design,48684708,8.7
+2024-02-01,Canva AI,Design,50855778,8.7
+2024-03-01,Canva AI,Design,49276889,8.7
+2024-04-01,Canva AI,Design,50725139,8.7
+2024-05-01,Canva AI,Design,57578756,8.7
+2024-06-01,Canva AI,Design,53071912,8.7
+2024-07-01,Canva AI,Design,54455382,8.7
+2024-08-01,Canva AI,Design,60599337,8.7
+2024-09-01,Canva AI,Design,63688592,8.7
+2024-10-01,Canva AI,Design,57654432,8.7
+2024-11-01,Canva AI,Design,60276380,8.7
+2024-12-01,Canva AI,Design,62805737,8.7
+2025-01-01,Canva AI,Design,66700699,8.7
+2025-02-01,Canva AI,Design,62765424,8.7
+2025-03-01,Canva AI,Design,65488479,8.7
+2025-04-01,Canva AI,Design,68862707,8.7
+2025-05-01,Canva AI,Design,69534546,8.7
+2025-06-01,Canva AI,Design,69222006,8.7
+2025-07-01,Canva AI,Design,71125614,8.7
+2025-08-01,Canva AI,Design,69836113,8.7
+2025-09-01,Canva AI,Design,73766499,8.7
+2025-10-01,Canva AI,Design,75177685,8.7
+2025-11-01,Canva AI,Design,77837378,8.7
+2025-12-01,Canva AI,Design,77531420,8.7
+2024-01-01,Grammarly,Writing,45636577,8.4
+2024-02-01,Grammarly,Writing,46923572,8.4
+2024-03-01,Grammarly,Writing,46301375,8.4
+2024-04-01,Grammarly,Writing,47131690,8.4
+2024-05-01,Grammarly,Writing,47274458,8.4
+2024-06-01,Grammarly,Writing,47765703,8.4
+2024-07-01,Grammarly,Writing,47292392,8.4
+2024-08-01,Grammarly,Writing,49383310,8.4
+2024-09-01,Grammarly,Writing,49361372,8.4
+2024-10-01,Grammarly,Writing,53245958,8.4
+2024-11-01,Grammarly,Writing,53094256,8.4
+2024-12-01,Grammarly,Writing,51903471,8.4
+2025-01-01,Grammarly,Writing,50736599,8.4
+2025-02-01,Grammarly,Writing,50794699,8.4
+2025-03-01,Grammarly,Writing,55079253,8.4
+2025-04-01,Grammarly,Writing,54241300,8.4
+2025-05-01,Grammarly,Writing,55247393,8.4
+2025-06-01,Grammarly,Writing,52231787,8.4
+2025-07-01,Grammarly,Writing,57329761,8.4
+2025-08-01,Grammarly,Writing,57216702,8.4
+2025-09-01,Grammarly,Writing,55221560,8.4
+2025-10-01,Grammarly,Writing,56992274,8.4
+2025-11-01,Grammarly,Writing,58966614,8.4
+2025-12-01,Grammarly,Writing,59298996,8.4
+2024-01-01,Jasper,Writing,5947409,7.8
+2024-02-01,Jasper,Writing,5981372,7.8
+2024-03-01,Jasper,Writing,5954644,7.8
+2024-04-01,Jasper,Writing,6027461,7.8
+2024-05-01,Jasper,Writing,6264868,7.8
+2024-06-01,Jasper,Writing,5538001,7.8
+2024-07-01,Jasper,Writing,5957366,7.8
+2024-08-01,Jasper,Writing,6031772,7.8
+2024-09-01,Jasper,Writing,6053278,7.8
+2024-10-01,Jasper,Writing,5933055,7.8
+2024-11-01,Jasper,Writing,5683790,7.8
+2024-12-01,Jasper,Writing,6059039,7.8
+2025-01-01,Jasper,Writing,6310923,7.8
+2025-02-01,Jasper,Writing,5723904,7.8
+2025-03-01,Jasper,Writing,6155489,7.8
+2025-04-01,Jasper,Writing,5940865,7.8
+2025-05-01,Jasper,Writing,5988961,7.8
+2025-06-01,Jasper,Writing,5810478,7.8
+2025-07-01,Jasper,Writing,5939797,7.8
+2025-08-01,Jasper,Writing,6234008,7.8
+2025-09-01,Jasper,Writing,6104877,7.8
+2025-10-01,Jasper,Writing,6311816,7.8
+2025-11-01,Jasper,Writing,6211934,7.8
+2025-12-01,Jasper,Writing,6079035,7.8
+2024-01-01,Notion AI,Productivity,18941724,8.3
+2024-02-01,Notion AI,Productivity,18565323,8.3
+2024-03-01,Notion AI,Productivity,19117186,8.3
+2024-04-01,Notion AI,Productivity,18820648,8.3
+2024-05-01,Notion AI,Productivity,19370006,8.3
+2024-06-01,Notion AI,Productivity,19267633,8.3
+2024-07-01,Notion AI,Productivity,20628356,8.3
+2024-08-01,Notion AI,Productivity,19673295,8.3
+2024-09-01,Notion AI,Productivity,21248587,8.3
+2024-10-01,Notion AI,Productivity,21014130,8.3
+2024-11-01,Notion AI,Productivity,22271439,8.3
+2024-12-01,Notion AI,Productivity,22396102,8.3
+2025-01-01,Notion AI,Productivity,23514816,8.3
+2025-02-01,Notion AI,Productivity,23195935,8.3
+2025-03-01,Notion AI,Productivity,22017136,8.3
+2025-04-01,Notion AI,Productivity,23475560,8.3
+2025-05-01,Notion AI,Productivity,23104264,8.3
+2025-06-01,Notion AI,Productivity,23998223,8.3
+2025-07-01,Notion AI,Productivity,25941122,8.3
+2025-08-01,Notion AI,Productivity,25745905,8.3
+2025-09-01,Notion AI,Productivity,25178218,8.3
+2025-10-01,Notion AI,Productivity,25384188,8.3
+2025-11-01,Notion AI,Productivity,26677831,8.3
+2025-12-01,Notion AI,Productivity,26141142,8.3
+2024-01-01,Runway,Video Generation,6859060,8.6
+2024-02-01,Runway,Video Generation,7277487,8.6
+2024-03-01,Runway,Video Generation,7683690,8.6
+2024-04-01,Runway,Video Generation,7788783,8.6
+2024-05-01,Runway,Video Generation,7336999,8.6
+2024-06-01,Runway,Video Generation,8189015,8.6
+2024-07-01,Runway,Video Generation,8376428,8.6
+2024-08-01,Runway,Video Generation,8716013,8.6
+2024-09-01,Runway,Video Generation,9297337,8.6
+2024-10-01,Runway,Video Generation,8568080,8.6
+2024-11-01,Runway,Video Generation,9240592,8.6
+2024-12-01,Runway,Video Generation,9861407,8.6
+2025-01-01,Runway,Video Generation,9506781,8.6
+2025-02-01,Runway,Video Generation,10734906,8.6
+2025-03-01,Runway,Video Generation,10705134,8.6
+2025-04-01,Runway,Video Generation,11182751,8.6
+2025-05-01,Runway,Video Generation,11040543,8.6
+2025-06-01,Runway,Video Generation,11852389,8.6
+2025-07-01,Runway,Video Generation,12299021,8.6
+2025-08-01,Runway,Video Generation,12360296,8.6
+2025-09-01,Runway,Video Generation,12731683,8.6
+2025-10-01,Runway,Video Generation,13127674,8.6
+2025-11-01,Runway,Video Generation,13065329,8.6
+2025-12-01,Runway,Video Generation,13753961,8.6
+2024-01-01,ElevenLabs,Audio,9954243,8.9
+2024-02-01,ElevenLabs,Audio,10469043,8.9
+2024-03-01,ElevenLabs,Audio,11033561,8.9
+2024-04-01,ElevenLabs,Audio,10735093,8.9
+2024-05-01,ElevenLabs,Audio,11432194,8.9
+2024-06-01,ElevenLabs,Audio,12404714,8.9
+2024-07-01,ElevenLabs,Audio,12018335,8.9
+2024-08-01,ElevenLabs,Audio,12408953,8.9
+2024-09-01,ElevenLabs,Audio,13248009,8.9
+2024-10-01,ElevenLabs,Audio,13974216,8.9
+2024-11-01,ElevenLabs,Audio,14110822,8.9
+2024-12-01,ElevenLabs,Audio,15181769,8.9
+2025-01-01,ElevenLabs,Audio,15499088,8.9
+2025-02-01,ElevenLabs,Audio,16034531,8.9
+2025-03-01,ElevenLabs,Audio,16456028,8.9
+2025-04-01,ElevenLabs,Audio,17923377,8.9
+2025-05-01,ElevenLabs,Audio,17233136,8.9
+2025-06-01,ElevenLabs,Audio,16868053,8.9
+2025-07-01,ElevenLabs,Audio,19468857,8.9
+2025-08-01,ElevenLabs,Audio,18961034,8.9
+2025-09-01,ElevenLabs,Audio,19962286,8.9
+2025-10-01,ElevenLabs,Audio,21403393,8.9
+2025-11-01,ElevenLabs,Audio,20290545,8.9
+2025-12-01,ElevenLabs,Audio,21232761,8.9
+2024-01-01,DeepSeek,Chatbot,33318658,8.7
+2024-02-01,DeepSeek,Chatbot,35874464,8.7
+2024-03-01,DeepSeek,Chatbot,39096434,8.7
+2024-04-01,DeepSeek,Chatbot,41154028,8.7
+2024-05-01,DeepSeek,Chatbot,42895322,8.7
+2024-06-01,DeepSeek,Chatbot,42776613,8.7
+2024-07-01,DeepSeek,Chatbot,43652799,8.7
+2024-08-01,DeepSeek,Chatbot,49328819,8.7
+2024-09-01,DeepSeek,Chatbot,50979061,8.7
+2024-10-01,DeepSeek,Chatbot,55044778,8.7
+2024-11-01,DeepSeek,Chatbot,58211890,8.7
+2024-12-01,DeepSeek,Chatbot,60110139,8.7
+2025-01-01,DeepSeek,Chatbot,64288315,8.7
+2025-02-01,DeepSeek,Chatbot,66451542,8.7
+2025-03-01,DeepSeek,Chatbot,70399572,8.7
+2025-04-01,DeepSeek,Chatbot,71224272,8.7
+2025-05-01,DeepSeek,Chatbot,75988937,8.7
+2025-06-01,DeepSeek,Chatbot,80694206,8.7
+2025-07-01,DeepSeek,Chatbot,86305107,8.7
+2025-08-01,DeepSeek,Chatbot,87398544,8.7
+2025-09-01,DeepSeek,Chatbot,94317372,8.7
+2025-10-01,DeepSeek,Chatbot,96731042,8.7
+2025-11-01,DeepSeek,Chatbot,102023091,8.7
+2025-12-01,DeepSeek,Chatbot,110178613,8.7
+2024-01-01,Character.AI,Chatbot,26325829,7.9
+2024-02-01,Character.AI,Chatbot,27126250,7.9
+2024-03-01,Character.AI,Chatbot,27184756,7.9
+2024-04-01,Character.AI,Chatbot,26669729,7.9
+2024-05-01,Character.AI,Chatbot,28318615,7.9
+2024-06-01,Character.AI,Chatbot,29793175,7.9
+2024-07-01,Character.AI,Chatbot,29120147,7.9
+2024-08-01,Character.AI,Chatbot,29781811,7.9
+2024-09-01,Character.AI,Chatbot,30818152,7.9
+2024-10-01,Character.AI,Chatbot,31279903,7.9
+2024-11-01,Character.AI,Chatbot,30259491,7.9
+2024-12-01,Character.AI,Chatbot,31806132,7.9
+2025-01-01,Character.AI,Chatbot,30894634,7.9
+2025-02-01,Character.AI,Chatbot,30275773,7.9
+2025-03-01,Character.AI,Chatbot,30746186,7.9
+2025-04-01,Character.AI,Chatbot,30153299,7.9
+2025-05-01,Character.AI,Chatbot,30959807,7.9
+2025-06-01,Character.AI,Chatbot,31717380,7.9
+2025-07-01,Character.AI,Chatbot,33097346,7.9
+2025-08-01,Character.AI,Chatbot,34258493,7.9
+2025-09-01,Character.AI,Chatbot,31475776,7.9
+2025-10-01,Character.AI,Chatbot,33490171,7.9
+2025-11-01,Character.AI,Chatbot,32323363,7.9
+2025-12-01,Character.AI,Chatbot,34110759,7.9
+2024-01-01,QuillBot,Writing,31874156,8.1
+2024-02-01,QuillBot,Writing,30544753,8.1
+2024-03-01,QuillBot,Writing,33552277,8.1
+2024-04-01,QuillBot,Writing,32371232,8.1
+2024-05-01,QuillBot,Writing,32765972,8.1
+2024-06-01,QuillBot,Writing,32552973,8.1
+2024-07-01,QuillBot,Writing,33301891,8.1
+2024-08-01,QuillBot,Writing,34748737,8.1
+2024-09-01,QuillBot,Writing,34454687,8.1
+2024-10-01,QuillBot,Writing,35343003,8.1
+2024-11-01,QuillBot,Writing,35731703,8.1
+2024-12-01,QuillBot,Writing,37115870,8.1
+2025-01-01,QuillBot,Writing,35687591,8.1
+2025-02-01,QuillBot,Writing,34805415,8.1
+2025-03-01,QuillBot,Writing,37960849,8.1
+2025-04-01,QuillBot,Writing,36781552,8.1
+2025-05-01,QuillBot,Writing,38777186,8.1
+2025-06-01,QuillBot,Writing,38333615,8.1
+2025-07-01,QuillBot,Writing,38126133,8.1
+2025-08-01,QuillBot,Writing,39063991,8.1
+2025-09-01,QuillBot,Writing,41331463,8.1
+2025-10-01,QuillBot,Writing,41893809,8.1
+2025-11-01,QuillBot,Writing,39913812,8.1
+2025-12-01,QuillBot,Writing,40422546,8.1
+2024-01-01,Otter.ai,Productivity,9290584,8.0
+2024-02-01,Otter.ai,Productivity,8903246,8.0
+2024-03-01,Otter.ai,Productivity,9364672,8.0
+2024-04-01,Otter.ai,Productivity,9403803,8.0
+2024-05-01,Otter.ai,Productivity,9642228,8.0
+2024-06-01,Otter.ai,Productivity,9453156,8.0
+2024-07-01,Otter.ai,Productivity,9371701,8.0
+2024-08-01,Otter.ai,Productivity,9367417,8.0
+2024-09-01,Otter.ai,Productivity,9798577,8.0
+2024-10-01,Otter.ai,Productivity,10148909,8.0
+2024-11-01,Otter.ai,Productivity,10352997,8.0
+2024-12-01,Otter.ai,Productivity,11217669,8.0
+2025-01-01,Otter.ai,Productivity,11117596,8.0
+2025-02-01,Otter.ai,Productivity,10606734,8.0
+2025-03-01,Otter.ai,Productivity,11201440,8.0
+2025-04-01,Otter.ai,Productivity,11114674,8.0
+2025-05-01,Otter.ai,Productivity,11323439,8.0
+2025-06-01,Otter.ai,Productivity,11656632,8.0
+2025-07-01,Otter.ai,Productivity,11984621,8.0
+2025-08-01,Otter.ai,Productivity,11821008,8.0
+2025-09-01,Otter.ai,Productivity,12508565,8.0
+2025-10-01,Otter.ai,Productivity,11882024,8.0
+2025-11-01,Otter.ai,Productivity,12490448,8.0
+2025-12-01,Otter.ai,Productivity,13663190,8.0
