@@ -130,6 +130,65 @@ plt.savefig(OUTPUT_DIR / "top5_monthly_trend.png", dpi=120)
 plt.show()
 plt.close()
 
+# ---------- FULL DASHBOARD ----------
+fig, axes = plt.subplots(2, 3, figsize=(20, 11))
+fig.suptitle("AI Pulse: AI Tools Analysis Dashboard", fontsize=20, fontweight="bold")
+
+# 1. Top 10 tools
+ax = axes[0, 0]
+bars = ax.barh(top_10.index, top_10.values, color="steelblue")
+ax.bar_label(bars, fmt="%.0f M", padding=2, fontsize=8)
+ax.set_title("Top 10 Tools by Average Users")
+ax.set_xlabel("Users (Millions)")
+ax.set_xlim(0, top_10.max() * 1.2)
+
+# 2. Category distribution
+ax = axes[0, 1]
+ax.pie(category_users, labels=category_users.index,
+       autopct=lambda p: f"{p:.0f}%" if p >= 5 else "",
+       startangle=90, textprops={"fontsize": 8})
+ax.set_title("Category Distribution")
+
+# 3. Monthly total usage
+ax = axes[0, 2]
+ax.plot(monthly_usage.index, monthly_usage.values, marker="o", color="darkorange")
+ax.set_title("Monthly Total Usage")
+ax.set_ylabel("Users (Millions)")
+ax.tick_params(axis="x", rotation=45)
+ax.grid(linestyle="--", alpha=0.4)
+
+# 4. Users vs rating
+ax = axes[1, 0]
+ax.scatter(tool_summary["Average_Users"], tool_summary["Average_Rating"],
+           color="teal", s=50)
+ax.set_title("Users vs Popularity Rating")
+ax.set_xlabel("Average Users (Millions)")
+ax.set_ylabel("Average Rating")
+ax.grid(linestyle="--", alpha=0.4)
+
+# 5. Chatbots only
+ax = axes[1, 1]
+bars = ax.barh(chatbots.index, chatbots.values, color="mediumpurple")
+ax.bar_label(bars, fmt="%.0f M", padding=2, fontsize=8)
+ax.set_title("Chatbots: Average Users")
+ax.set_xlabel("Users (Millions)")
+ax.set_xlim(0, chatbots.max() * 1.2)
+
+# 6. Top 5 trend
+ax = axes[1, 2]
+for tool in trend.columns:
+    ax.plot(trend.index, trend[tool], label=tool)
+ax.set_title("Top 5 Tools Monthly Trend")
+ax.set_ylabel("Users (Millions)")
+ax.tick_params(axis="x", rotation=45)
+ax.legend(fontsize=8)
+ax.grid(linestyle="--", alpha=0.4)
+
+plt.tight_layout(rect=[0, 0, 1, 0.95])
+plt.savefig(OUTPUT_DIR / "dashboard.png", dpi=120)
+plt.show()
+plt.close()
+
 # ---------- Basic Information ----------
 print("\n===== AI TOOLS ANALYSIS =====")
 print("Total Records:", len(data))
